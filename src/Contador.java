@@ -15,7 +15,7 @@ public class Contador {
             contar(parametroUm, parametroDois);
         } catch (ParametrosInvalidosException erro) {
             System.out.println(erro.getMessage());
-        }
+        } terminal.close();
     }
 
     public static void contar(int parametroUm, int parametroDois) throws ParametrosInvalidosException {
