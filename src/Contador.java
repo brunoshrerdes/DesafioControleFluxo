@@ -1,4 +1,5 @@
 package src;
+
 import java.util.Scanner;
 
 public class Contador {
@@ -15,7 +16,8 @@ public class Contador {
             contar(parametroUm, parametroDois);
         } catch (ParametrosInvalidosException erro) {
             System.out.println(erro.getMessage());
-        } terminal.close();
+        }
+        terminal.close();
     }
 
     public static void contar(int parametroUm, int parametroDois) throws ParametrosInvalidosException {
