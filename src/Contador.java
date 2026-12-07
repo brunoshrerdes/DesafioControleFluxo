@@ -1,3 +1,4 @@
+package src;
 import java.util.Scanner;
 
 public class Contador {
@@ -13,7 +14,7 @@ public class Contador {
         try {
             contar(parametroUm, parametroDois);
         } catch (ParametrosInvalidosException erro) {
-            System.out.println("O segundo parâmetro deve ser maior que o primeiro");
+            System.out.println(erro.getMessage());
         }
     }
 
